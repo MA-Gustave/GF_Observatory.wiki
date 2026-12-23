@@ -1,5 +1,9 @@
 # Evidence identity, immutability and provenance
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** SQLite qualified-history ingestion, comparisons and reports do not compile GF or alter the RGL or review decisions. Canonical release producer adapters and formal R5–R7 qualification remain distinct. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 Observatory stores a **derived private read model**. It never becomes the authority that produced the GF/WordBench evidence.
 
 ## Identities

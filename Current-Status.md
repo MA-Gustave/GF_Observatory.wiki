@@ -1,5 +1,9 @@
 # Current version and status
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The installed reader imports completed WordBench/Defluens practical full pilot ZIPs; the 14-language/15-intent scope is technical candidate evidence, not linguistic certification. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 **Version:** GF Observatory **1.0.0rc1** (release candidate, November 5, 2026).
 
 ## Implemented scope

@@ -1,3 +1,7 @@
+<!-- koa-sentient-linguistic-20261221:begin -->
+> **Orientation linguistique (21 décembre 2026, candidate).** Observatoire indépendant, lecture et analyse des preuves GF; pas compilateur, ni arbitre, ni orchestrateur de release. Voir [[SenTient-et-ressources-linguistiques]] pour la cible, les limites et les routes vers les sources propriétaires.
+<!-- koa-sentient-linguistic-20261221:end -->
+
 # Accepted practical pilot ZIP contract
 
 **Supported source format:** a completed WordBench/Defluens practical **`full`** batch ZIP with `batch_summary.json` schema `defluens.pilot-batch/1.0`. This is **not** the canonical WordBench release manifest format.

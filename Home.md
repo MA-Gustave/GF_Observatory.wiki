@@ -1,4 +1,14 @@
+<!-- koa-sentient-linguistic-20261221:begin -->
+> **Orientation linguistique (21 décembre 2026, candidate).** Observatoire indépendant, lecture et analyse des preuves GF; pas compilateur, ni arbitre, ni orchestrateur de release. Voir [[SenTient-et-ressources-linguistiques]] pour la cible, les limites et les routes vers les sources propriétaires.
+<!-- koa-sentient-linguistic-20261221:end -->
+
 # GF Observatory — GitHub Wiki
+
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The current source confirms the independent, read-only GF evidence-observation boundary.
+>
+> **Version/scope: ** 1.0.0rc1 (independent evidence reader). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
 
 **Repository documentation for GF Observatory 1.0.0rc1.** The app is a local-first, independent, read-only evidence consumer, not a GF compiler or a language release authority.
 
